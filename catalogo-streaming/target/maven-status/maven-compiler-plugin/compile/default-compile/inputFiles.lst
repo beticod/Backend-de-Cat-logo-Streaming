@@ -1,0 +1,8 @@
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/HibernateUtil.java
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/model/Pelicula.java
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/repository/PeliculaRepository.java
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/model/Estudio.java
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/repository/EstudioRepository.java
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/model/Critica.java
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/repository/CriticaRepository.java
+/home/usuario/Escritorio/Examen2/catalogo-streaming/src/main/java/es/dam/streamingcatalog/Main.java
